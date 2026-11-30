@@ -72,6 +72,21 @@
       <figure><img loading="lazy" src="img/registock/pdv.webp" alt="Frente de caixa" data-leg="Frente de caixa (PDV) para vendas rápidas no balcão."><figcaption>Frente de caixa (PDV)</figcaption></figure>
       <figure><img loading="lazy" src="img/registock/contas.webp" alt="Financeiro" data-leg="Financeiro: faturamento, taxas do canal, lucro, saldo e vencimentos."><figcaption>Financeiro</figcaption></figure>
     </div>
+
+    <h3>Qualidade e testes automatizados</h3>
+    <p class="lead">Cerca de <b>5,9 mil testes automatizados</b> em quatro suítes. É a contagem pelo código-fonte; a execução passa de 6,5 mil casos por causa dos testes parametrizados.</p>
+    <div class="metricas">
+      <div><b>1.039</b><span>API · unitários</span><small>xUnit</small></div>
+      <div><b>1.765</b><span>API · integração</span><small>xUnit</small></div>
+      <div><b>1.654</b><span>App · componentes e regras</span><small>Vitest</small></div>
+      <div><b>1.411</b><span>Ponta a ponta</span><small>Playwright</small></div>
+    </div>
+    <ul class="lista">
+      <li><b>Permissões como contrato:</b> testes de cobertura falham se um endpoint ou rota novo não declarar a permissão exigida, e cada permissão é testada com acesso permitido e negado (403).</li>
+      <li><b>Integração com banco real:</b> a API é testada contra PostgreSQL em contêiner (Testcontainers), além das regras isoladas nos testes unitários.</li>
+      <li><b>Fluxos reais no navegador:</b> mais de 170 especificações de Playwright cobrem as telas, com autenticação e limpeza de dados de teste automatizadas.</li>
+      <li><b>Padronização:</b> guia de padronização de testes, cenários documentados e relatórios com Allure e Playwright.</li>
+    </ul>
   </section>
 
   <!-- ===================== JERUSALEM ===================== -->

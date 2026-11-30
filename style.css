@@ -77,3 +77,9 @@ h3{font-size:1.3rem;margin-top:2rem}
   .topo nav a{margin-left:.8rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.galeria img{transition:none}}
+
+.metricas{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem;margin:1.5rem 0}
+.metricas div{background:var(--pedra);color:#f1e8d2;border-radius:10px;padding:1.1rem 1.2rem}
+.metricas b{display:block;font:700 2.2rem/1 Georgia,serif;color:#fff}
+.metricas span{display:block;margin-top:.4rem;font-weight:600}
+.metricas small{color:#d9a97d;text-transform:uppercase;letter-spacing:.1em;font-size:.72rem}
