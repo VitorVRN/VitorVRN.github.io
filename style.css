@@ -47,6 +47,9 @@ h3{font-size:1.3rem;margin-top:2rem}
 .galeria figure:hover img{transform:scale(1.04)}
 .galeria figcaption{position:absolute;inset:auto 0 0 0;padding:.5rem .8rem;font-size:.85rem;color:#fff;
   background:linear-gradient(0deg,#000a,#0000);pointer-events:none}
+.galeria.ui{grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}
+.galeria.ui figure{aspect-ratio:2/1;background:#fff}
+.galeria.ui img{object-position:top left}
 .galeria .espaco{display:grid;place-items:center;height:100%;color:var(--suave);border:2px dashed #0003;border-radius:8px;font-weight:600}
 
 .trilha{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
