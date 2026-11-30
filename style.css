@@ -1,0 +1,73 @@
+:root{
+  --areia:#e9d9b4; --areia-clara:#f6efdc; --barro:#b5562e; --pedra:#3b3226; --tinta:#2a241b; --suave:#6d604b;
+  --max:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.65 "Segoe UI",system-ui,sans-serif;color:var(--tinta);background:var(--areia-clara)}
+img{max-width:100%;display:block}
+a{color:var(--barro)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.2rem,5vw,3.6rem)}
+h2{font-size:clamp(1.9rem,4vw,2.8rem)}
+h3{font-size:1.3rem;margin-top:2rem}
+
+.topo{position:fixed;inset:0 0 auto 0;z-index:10;display:flex;justify-content:space-between;align-items:center;
+  padding:.8rem clamp(1rem,4vw,2.5rem);background:rgba(246,239,220,.92);backdrop-filter:blur(6px);border-bottom:1px solid #0001}
+.marca{font:700 1.2rem Georgia,serif;color:var(--pedra);text-decoration:none}
+.topo nav a{margin-left:1.2rem;color:var(--pedra);text-decoration:none;font-weight:600;font-size:.95rem}
+.topo nav a:hover{color:var(--barro)}
+
+.hero{min-height:100svh;display:flex;align-items:flex-end;color:#fff;
+  background:linear-gradient(180deg,#0000 30%,#1c150c 100%),var(--bg) center/cover}
+.hero-texto{max-width:var(--max);margin:0 auto;width:100%;padding:0 clamp(1rem,4vw,2.5rem) 9vh}
+.hero .lead{max-width:40rem;color:#f3ead4}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:700;color:var(--barro);margin:0 0 .6rem}
+.hero .eyebrow{color:#f1c9a4}
+.botao{display:inline-block;background:var(--barro);color:#fff;padding:.75rem 1.5rem;border-radius:6px;text-decoration:none;font-weight:700}
+.botao:hover{background:#984524}
+
+.secao{max-width:var(--max);margin:0 auto;padding:5rem clamp(1rem,4vw,2.5rem)}
+.secao.claro{max-width:none;background:var(--areia)}
+.secao.claro>*{max-width:calc(var(--max) - 2 * clamp(1rem,4vw,2.5rem));margin-left:auto;margin-right:auto}
+.lead{font-size:1.15rem;color:var(--suave);max-width:46rem}
+
+.colunas{display:grid;grid-template-columns:1.6fr 1fr;gap:2.5rem;align-items:start}
+.lista{padding-left:1.2rem}
+.lista li{margin:.4rem 0}
+.ficha{background:var(--pedra);color:#f1e8d2;border-radius:10px;padding:1.5rem 1.6rem}
+.ficha h3{margin-top:0;color:#fff}
+.ficha dt{font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;color:#d9a97d;margin-top:.9rem}
+.ficha dd{margin:0}
+
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
+.galeria figure{margin:0;position:relative;overflow:hidden;border-radius:8px;background:#0002;aspect-ratio:16/10}
+.galeria figure.grande{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.galeria img{width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:transform .35s}
+.galeria figure:hover img{transform:scale(1.04)}
+.galeria figcaption{position:absolute;inset:auto 0 0 0;padding:.5rem .8rem;font-size:.85rem;color:#fff;
+  background:linear-gradient(0deg,#000a,#0000);pointer-events:none}
+.galeria .espaco{display:grid;place-items:center;height:100%;color:var(--suave);border:2px dashed #0003;border-radius:8px;font-weight:600}
+
+.trilha{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.trilha li{border-left:4px solid #0003;padding:.4rem 1rem;background:#fff6}
+.trilha li.feito{border-color:var(--barro)}
+.trilha b{display:block}
+.trilha span{font-size:.85rem;color:var(--suave)}
+
+.contatos{list-style:none;padding:0;font-size:1.15rem}
+.contatos li{margin:.4rem 0}
+.rodape{text-align:center;padding:2rem;color:var(--suave);font-size:.9rem}
+
+.lightbox{position:fixed;inset:0;z-index:50;background:#000d;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1rem}
+.lightbox[hidden]{display:none}
+.lightbox img{max-height:82vh;border-radius:6px}
+.lightbox p{color:#eee;margin:.8rem 0 0;text-align:center}
+.fechar{position:absolute;top:.6rem;right:1rem;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer}
+
+@media (max-width:760px){
+  .colunas{grid-template-columns:1fr}
+  .galeria figure.grande{grid-column:auto;grid-row:auto;aspect-ratio:16/10}
+  .topo nav a{margin-left:.8rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.galeria img{transition:none}}

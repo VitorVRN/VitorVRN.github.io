@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vitor — Portfólio</title>
+<meta name="description" content="Portfólio de Vitor: Jerusalem (jogo 3D de construção de cidade em Godot) e Registock (SaaS de gestão de estoque).">
+<meta property="og:title" content="Vitor — Portfólio">
+<meta property="og:description" content="Jerusalem, um jogo 3D histórico, e Registock, um SaaS de estoque.">
+<meta property="og:image" content="img/jerusalem/casa_redonda.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo">
+  <a class="marca" href="#inicio">Vitor</a>
+  <nav>
+    <a href="#jerusalem">Jerusalem</a>
+    <a href="#registock">Registock</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="inicio">
+
+  <section class="hero" style="--bg:url('img/jerusalem/casa_redonda.webp')">
+    <div class="hero-texto">
+      <p class="eyebrow">Desenvolvedor de software</p>
+      <h1>Jogos, sistemas e histórias bem construídas.</h1>
+      <p class="lead">Dois projetos que mostram o que eu faço: um jogo 3D sobre a construção de Jerusalém e uma plataforma SaaS para gestão de estoque.</p>
+      <p><a class="botao" href="#jerusalem">Ver projetos</a></p>
+    </div>
+  </section>
+
+  <!-- ===================== JERUSALEM ===================== -->
+  <section id="jerusalem" class="secao">
+    <p class="eyebrow">Projeto 1 · Jogo</p>
+    <h2>Jerusalem</h2>
+    <p class="lead">Um RPG 3D em terceira pessoa com construção de cidade, ambientado em Jerusalém de c. 3000 a.C. até 1918 d.C., sempre fiel aos registros históricos.</p>
+
+    <div class="colunas">
+      <div>
+        <h3>A ideia</h3>
+        <p>Em vez de um herói imortal, a história passa de geração em geração: cada capítulo é um descendente da família do cananeu fundador. Habilidades e dificuldade são herdadas, e a cidade é a constante que atravessa os séculos.</p>
+        <h3>O que já existe (Capítulo 1 — O Assentamento)</h3>
+        <ul class="lista">
+          <li>Coleta, fabricação e ferramentas da Idade do Bronze Antigo: pedra lascada, pedra polida e cobre.</li>
+          <li>Construção em "raio-X": o material é entregue na obra até a estrutura ficar pronta.</li>
+          <li>Casa redonda de barro, silo, poço, pedra de moer, forno, campo de cevada e curral de cabras.</li>
+          <li>Estações do ano, chuva, dia e noite, sede e fome, e caça com funda.</li>
+          <li>Irmão que trabalha sozinho, moradores e um comerciante com burro (escambo, sem moeda).</li>
+          <li>Salvamento, menu unificado, bússola e sons gerados por código.</li>
+        </ul>
+      </div>
+      <aside class="ficha">
+        <h3>Ficha técnica</h3>
+        <dl>
+          <dt>Engine</dt><dd>Godot 4.7</dd>
+          <dt>Linguagem</dt><dd>GDScript (~6,6 mil linhas)</dd>
+          <dt>Plataforma</dt><dd>Windows (.exe)</dd>
+          <dt>Arte</dt><dd>Low poly gerada por código, shaders próprios (terreno, grama, água, folhagem)</dd>
+          <dt>Mapa</dt><dd>1 km × 1 km, em escala real</dd>
+          <dt>Qualidade</dt><dd>12 testes automáticos e documento de design vivo</dd>
+        </dl>
+      </aside>
+    </div>
+
+    <h3>Galeria</h3>
+    <div class="galeria">
+      <figure class="grande"><img loading="lazy" src="img/jerusalem/vila_geral.webp" alt="Visão geral da vila" data-leg="A vila: casa redonda, poço, oficina, forno e fogueira."><figcaption>A vila</figcaption></figure>
+      <figure><img loading="lazy" src="img/jerusalem/casa_redonda.webp" alt="Casa redonda de barro" data-leg="Casa redonda de barro, como nas fases iniciais do Bronze Antigo."><figcaption>Casa redonda de barro</figcaption></figure>
+      <figure><img loading="lazy" src="img/jerusalem/casa_dentro.webp" alt="Interior da casa" data-leg="Dentro da casa: o teto some quando o jogador entra."><figcaption>Interior da casa</figcaption></figure>
+      <figure><img loading="lazy" src="img/jerusalem/campo.webp" alt="Campo de cevada" data-leg="Campo de cevada e trigo, que cresce em etapas visíveis."><figcaption>Campo de cevada</figcaption></figure>
+      <figure><img loading="lazy" src="img/jerusalem/curral.webp" alt="Curral de cabras" data-leg="Curral de cabras: leite, queijo e cabritos."><figcaption>Curral de cabras</figcaption></figure>
+      <figure><img loading="lazy" src="img/jerusalem/silo.webp" alt="Silo de barro" data-leg="Silo de barro, o armazém da família."><figcaption>Silo de barro</figcaption></figure>
+      <figure><img loading="lazy" src="img/jerusalem/poco.webp" alt="Poço escavado" data-leg="Poço escavado à mão, com borda de pedras soltas."><figcaption>Poço</figcaption></figure>
+      <figure><img loading="lazy" src="img/jerusalem/pedra_de_moer.webp" alt="Pedra de moer" data-leg="Pedra de moer de sela: o jogador trabalha de joelhos."><figcaption>Pedra de moer</figcaption></figure>
+      <figure><img loading="lazy" src="img/jerusalem/forno.webp" alt="Forno de barro" data-leg="Forno de barro para pães achatados."><figcaption>Forno de barro</figcaption></figure>
+      <figure><img loading="lazy" src="img/jerusalem/comerciante.webp" alt="Comerciante e burro" data-leg="O comerciante chega do sul com um burro de carga."><figcaption>Comerciante e burro</figcaption></figure>
+      <figure><img loading="lazy" src="img/jerusalem/fogueira.webp" alt="Fogueira" data-leg="Fogueira: só um círculo de pedras e cinzas."><figcaption>Fogueira</figcaption></figure>
+      <figure><img loading="lazy" src="img/jerusalem/chuva.webp" alt="Chuva na vila" data-leg="Chuva no outono, no inverno e na primavera."><figcaption>Chuva</figcaption></figure>
+      <figure><img loading="lazy" src="img/jerusalem/animais.webp" alt="Lebre e gazela" data-leg="Lebres e gazelas fogem de quem chega perto."><figcaption>Caça</figcaption></figure>
+      <figure><img loading="lazy" src="img/jerusalem/gihon.webp" alt="Fonte de Gihon" data-leg="A fonte de Gihon, no vale do Cedrom."><figcaption>Fonte de Gihon</figcaption></figure>
+      <figure><img loading="lazy" src="img/jerusalem/ladeira.webp" alt="Ladeira" data-leg="Terraços nivelam o terreno sob cada construção."><figcaption>Terreno em terraços</figcaption></figure>
+      <figure><img loading="lazy" src="img/jerusalem/vale_grama.webp" alt="Vale com grama" data-leg="Grama em MultiMesh balançando ao vento."><figcaption>Vale e grama</figcaption></figure>
+    </div>
+
+    <h3>Roteiro</h3>
+    <ol class="trilha">
+      <li class="feito"><b>Cap. 1 · O Assentamento</b><span>c. 3000 a.C. · jogável</span></li>
+      <li><b>Cap. 2 · Cobre e bronze</b><span>comércio de metais</span></li>
+      <li><b>Cap. 3 · Fortificações e Gihon</b><span>Bronze Médio</span></li>
+      <li><b>Capítulos seguintes</b><span>até 1918 d.C.</span></li>
+    </ol>
+  </section>
+
+  <!-- ===================== REGISTOCK ===================== -->
+  <section id="registock" class="secao claro">
+    <p class="eyebrow">Projeto 2 · SaaS</p>
+    <h2>Registock</h2>
+    <p class="lead">Plataforma multi-tenant de gestão de estoque e operações logísticas para o mercado brasileiro, focada em eficiência operacional e menos erros humanos.</p>
+
+    <div class="colunas">
+      <div>
+        <h3>Destaques</h3>
+        <ul class="lista">
+          <li>Arquitetura em camadas (Clean Architecture) com CQRS e validação em pipeline.</li>
+          <li>Permissões granulares por usuário e por módulo, com testes que impedem endpoints sem controle de acesso.</li>
+          <li>Integrações com marketplaces (Shopee e Mercado Livre) e com a SEFAZ, em microsserviços.</li>
+          <li>Atualizações em tempo real com SignalR.</li>
+          <li>Extensão de Chrome e interface pensada para telas de 385 px.</li>
+          <li>Testes unitários, de integração e ponta a ponta, mais documentação de LGPD e segurança.</li>
+        </ul>
+      </div>
+      <aside class="ficha">
+        <h3>Stack</h3>
+        <dl>
+          <dt>Frontend</dt><dd>React 18, TypeScript, Vite, Tailwind, shadcn/ui</dd>
+          <dt>Backend</dt><dd>ASP.NET Core 8, MediatR, FluentValidation</dd>
+          <dt>Dados</dt><dd>PostgreSQL, Entity Framework Core</dd>
+          <dt>Auth</dt><dd>Firebase Auth e JWT</dd>
+          <dt>Infra</dt><dd>AWS, Google Cloud Run, GitHub Actions</dd>
+          <dt>Testes</dt><dd>xUnit, Vitest, Playwright</dd>
+        </dl>
+      </aside>
+    </div>
+
+    <!-- Quando houver prints sem dados reais: salve em img/registock/ e adicione aqui
+         <h3>Telas</h3><div class="galeria"><figure><img src="img/registock/x.webp" alt="..."></figure></div> -->
+  </section>
+
+  <!-- ===================== CONTATO ===================== -->
+  <section id="contato" class="secao">
+    <h2>Contato</h2>
+    <p class="lead">Vamos conversar?</p>
+    <ul class="contatos">
+      <li><a href="https://github.com/VitorVRN">github.com/VitorVRN</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="rodape">© <span id="ano"></span> Vitor</footer>
+
+<div class="lightbox" id="lb" hidden>
+  <button class="fechar" aria-label="Fechar">×</button>
+  <img alt="">
+  <p></p>
+</div>
+
+<script src="site.js"></script>
+</body>
+</html>
