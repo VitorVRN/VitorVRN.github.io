@@ -18,12 +18,14 @@ h3{font-size:1.3rem;margin-top:2rem}
 .topo nav a{margin-left:1.2rem;color:var(--pedra);text-decoration:none;font-weight:600;font-size:.95rem}
 .topo nav a:hover{color:var(--barro)}
 
-.hero{min-height:100svh;display:flex;align-items:flex-end;color:#fff;
-  background:linear-gradient(180deg,#0000 30%,#1c150c 100%),var(--bg) center/cover}
-.hero-texto{max-width:var(--max);margin:0 auto;width:100%;padding:0 clamp(1rem,4vw,2.5rem) 9vh}
-.hero .lead{max-width:40rem;color:#f3ead4}
+.hero{min-height:100svh;display:grid;grid-template-columns:1fr 1.1fr;gap:2.5rem;align-items:center;
+  padding:6rem clamp(1rem,4vw,2.5rem) 3rem;max-width:1280px;margin:0 auto}
+.hero-texto .lead{max-width:36rem}
+.hero-img{width:100%;border-radius:12px;box-shadow:0 24px 60px #3b32264d;border:1px solid #0001}
+.aviso{max-width:46rem;background:#fff7e0;border-left:4px solid var(--barro);padding:.7rem 1rem;border-radius:4px;font-size:.95rem}
+.botao.sec{background:transparent;color:var(--pedra);border:2px solid var(--pedra);padding:.65rem 1.4rem;margin-left:.5rem}
+.botao.sec:hover{background:var(--pedra);color:#fff}
 .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:700;color:var(--barro);margin:0 0 .6rem}
-.hero .eyebrow{color:#f1c9a4}
 .botao{display:inline-block;background:var(--barro);color:#fff;padding:.75rem 1.5rem;border-radius:6px;text-decoration:none;font-weight:700}
 .botao:hover{background:#984524}
 
@@ -68,6 +70,7 @@ h3{font-size:1.3rem;margin-top:2rem}
 .lightbox p{color:#eee;margin:.8rem 0 0;text-align:center}
 .fechar{position:absolute;top:.6rem;right:1rem;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer}
 
+@media (max-width:900px){.hero{grid-template-columns:1fr;min-height:auto;padding-top:6rem}}
 @media (max-width:760px){
   .colunas{grid-template-columns:1fr}
   .galeria figure.grande{grid-column:auto;grid-row:auto;aspect-ratio:16/10}

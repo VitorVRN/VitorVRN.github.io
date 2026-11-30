@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vitor — Portfólio</title>
-<meta name="description" content="Portfólio de Vitor: Jerusalem (jogo 3D de construção de cidade em Godot) e Registock (SaaS de gestão de estoque).">
+<meta name="description" content="Portfólio de Vitor: Registock (SaaS de gestão de estoque) e Jerusalem (protótipo de jogo 3D em Godot).">
 <meta property="og:title" content="Vitor — Portfólio">
-<meta property="og:description" content="Jerusalem, um jogo 3D histórico, e Registock, um SaaS de estoque.">
-<meta property="og:image" content="img/jerusalem/casa_redonda.webp">
+<meta property="og:description" content="Registock, um SaaS de estoque, e Jerusalem, um protótipo de jogo 3D histórico.">
+<meta property="og:image" content="img/registock/painel.webp">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,34 +15,77 @@
 <header class="topo">
   <a class="marca" href="#inicio">Vitor</a>
   <nav>
-    <a href="#jerusalem">Jerusalem</a>
     <a href="#registock">Registock</a>
+    <a href="#jerusalem">Jerusalem</a>
     <a href="#contato">Contato</a>
   </nav>
 </header>
 
 <main id="inicio">
 
-  <section class="hero" style="--bg:url('img/jerusalem/casa_redonda.webp')">
+  <section class="hero">
     <div class="hero-texto">
       <p class="eyebrow">Desenvolvedor de software</p>
-      <h1>Jogos, sistemas e histórias bem construídas.</h1>
-      <p class="lead">Dois projetos que mostram o que eu faço: um jogo 3D sobre a construção de Jerusalém e uma plataforma SaaS para gestão de estoque.</p>
-      <p><a class="botao" href="#jerusalem">Ver projetos</a></p>
+      <h1>Sistemas sólidos, do banco de dados à tela.</h1>
+      <p class="lead">Meu projeto principal é o Registock, uma plataforma SaaS de gestão de estoque e operações com integrações a marketplaces e SEFAZ. Fora do expediente, também faço um jogo 3D, o Jerusalem.</p>
+      <p><a class="botao" href="#registock">Ver o Registock</a> <a class="botao sec" href="#jerusalem">Projeto pessoal</a></p>
+    </div>
+    <img class="hero-img" src="img/registock/painel.webp" alt="Painel do Registock">
+  </section>
+
+  <!-- ===================== REGISTOCK ===================== -->
+  <section id="registock" class="secao claro">
+    <p class="eyebrow">Projeto principal · SaaS</p>
+    <h2>Registock</h2>
+    <p class="lead">Plataforma multi-tenant de gestão de estoque e operações logísticas para o mercado brasileiro, focada em eficiência operacional e menos erros humanos.</p>
+
+    <div class="colunas">
+      <div>
+        <h3>Destaques</h3>
+        <ul class="lista">
+          <li>Arquitetura em camadas (Clean Architecture) com CQRS e validação em pipeline.</li>
+          <li>Permissões granulares por usuário e por módulo, com testes que impedem endpoints sem controle de acesso.</li>
+          <li>Integrações com marketplaces (Shopee e Mercado Livre) e com a SEFAZ, em microsserviços.</li>
+          <li>Atualizações em tempo real com SignalR.</li>
+          <li>Extensão de Chrome e interface pensada para telas de 385 px.</li>
+          <li>Testes unitários, de integração e ponta a ponta, mais documentação de LGPD e segurança.</li>
+        </ul>
+      </div>
+      <aside class="ficha">
+        <h3>Stack</h3>
+        <dl>
+          <dt>Frontend</dt><dd>React 18, TypeScript, Vite, Tailwind, shadcn/ui</dd>
+          <dt>Backend</dt><dd>ASP.NET Core 8, MediatR, FluentValidation</dd>
+          <dt>Dados</dt><dd>PostgreSQL, Entity Framework Core</dd>
+          <dt>Auth</dt><dd>Firebase Auth e JWT</dd>
+          <dt>Infra</dt><dd>AWS, Google Cloud Run, GitHub Actions</dd>
+          <dt>Testes</dt><dd>xUnit, Vitest, Playwright</dd>
+        </dl>
+      </aside>
+    </div>
+
+    <h3>Telas</h3>
+    <div class="galeria ui">
+      <figure><img loading="lazy" src="img/registock/landing.webp" alt="Página inicial do Registock" data-leg="Página inicial do Registock."><figcaption>Página inicial</figcaption></figure>
+      <figure><img loading="lazy" src="img/registock/painel.webp" alt="Painel com alertas e módulos" data-leg="Painel inicial: alertas ativos e módulos liberados por permissão."><figcaption>Painel e módulos</figcaption></figure>
+      <figure><img loading="lazy" src="img/registock/produtos.webp" alt="Lista de produtos" data-leg="Lista de produtos com filtros de estoque, busca, importação e exportação."><figcaption>Produtos e estoque</figcaption></figure>
+      <figure><img loading="lazy" src="img/registock/pdv.webp" alt="Frente de caixa" data-leg="Frente de caixa (PDV) para vendas rápidas no balcão."><figcaption>Frente de caixa (PDV)</figcaption></figure>
+      <figure><img loading="lazy" src="img/registock/contas.webp" alt="Financeiro" data-leg="Financeiro: faturamento, taxas do canal, lucro, saldo e vencimentos."><figcaption>Financeiro</figcaption></figure>
     </div>
   </section>
 
   <!-- ===================== JERUSALEM ===================== -->
   <section id="jerusalem" class="secao">
-    <p class="eyebrow">Projeto 1 · Jogo</p>
+    <p class="eyebrow">Projeto pessoal · Jogo em desenvolvimento</p>
     <h2>Jerusalem</h2>
     <p class="lead">Um RPG 3D em terceira pessoa com construção de cidade, ambientado em Jerusalém de c. 3000 a.C. até 1918 d.C., sempre fiel aos registros históricos.</p>
+    <p class="aviso">Projeto de fim de semana, ainda em estágio inicial: o que você vê aqui é um protótipo do primeiro capítulo, com a maior parte do jogo ainda por fazer.</p>
 
     <div class="colunas">
       <div>
         <h3>A ideia</h3>
         <p>Em vez de um herói imortal, a história passa de geração em geração: cada capítulo é um descendente da família do cananeu fundador. Habilidades e dificuldade são herdadas, e a cidade é a constante que atravessa os séculos.</p>
-        <h3>O que já existe (Capítulo 1 — O Assentamento)</h3>
+        <h3>O que existe hoje (protótipo do Capítulo 1)</h3>
         <ul class="lista">
           <li>Coleta, fabricação e ferramentas da Idade do Bronze Antigo: pedra lascada, pedra polida e cobre.</li>
           <li>Construção em "raio-X": o material é entregue na obra até a estrutura ficar pronta.</li>
@@ -85,54 +128,13 @@
       <figure><img loading="lazy" src="img/jerusalem/vale_grama.webp" alt="Vale com grama" data-leg="Grama em MultiMesh balançando ao vento."><figcaption>Vale e grama</figcaption></figure>
     </div>
 
-    <h3>Roteiro</h3>
+    <h3>Roteiro (planejado)</h3>
     <ol class="trilha">
       <li class="feito"><b>Cap. 1 · O Assentamento</b><span>c. 3000 a.C. · jogável</span></li>
       <li><b>Cap. 2 · Cobre e bronze</b><span>comércio de metais</span></li>
       <li><b>Cap. 3 · Fortificações e Gihon</b><span>Bronze Médio</span></li>
       <li><b>Capítulos seguintes</b><span>até 1918 d.C.</span></li>
     </ol>
-  </section>
-
-  <!-- ===================== REGISTOCK ===================== -->
-  <section id="registock" class="secao claro">
-    <p class="eyebrow">Projeto 2 · SaaS</p>
-    <h2>Registock</h2>
-    <p class="lead">Plataforma multi-tenant de gestão de estoque e operações logísticas para o mercado brasileiro, focada em eficiência operacional e menos erros humanos.</p>
-
-    <div class="colunas">
-      <div>
-        <h3>Destaques</h3>
-        <ul class="lista">
-          <li>Arquitetura em camadas (Clean Architecture) com CQRS e validação em pipeline.</li>
-          <li>Permissões granulares por usuário e por módulo, com testes que impedem endpoints sem controle de acesso.</li>
-          <li>Integrações com marketplaces (Shopee e Mercado Livre) e com a SEFAZ, em microsserviços.</li>
-          <li>Atualizações em tempo real com SignalR.</li>
-          <li>Extensão de Chrome e interface pensada para telas de 385 px.</li>
-          <li>Testes unitários, de integração e ponta a ponta, mais documentação de LGPD e segurança.</li>
-        </ul>
-      </div>
-      <aside class="ficha">
-        <h3>Stack</h3>
-        <dl>
-          <dt>Frontend</dt><dd>React 18, TypeScript, Vite, Tailwind, shadcn/ui</dd>
-          <dt>Backend</dt><dd>ASP.NET Core 8, MediatR, FluentValidation</dd>
-          <dt>Dados</dt><dd>PostgreSQL, Entity Framework Core</dd>
-          <dt>Auth</dt><dd>Firebase Auth e JWT</dd>
-          <dt>Infra</dt><dd>AWS, Google Cloud Run, GitHub Actions</dd>
-          <dt>Testes</dt><dd>xUnit, Vitest, Playwright</dd>
-        </dl>
-      </aside>
-    </div>
-
-    <h3>Telas</h3>
-    <div class="galeria ui">
-      <figure><img loading="lazy" src="img/registock/landing.webp" alt="Página inicial do Registock" data-leg="Página inicial do Registock."><figcaption>Página inicial</figcaption></figure>
-      <figure><img loading="lazy" src="img/registock/painel.webp" alt="Painel com alertas e módulos" data-leg="Painel inicial: alertas ativos e módulos liberados por permissão."><figcaption>Painel e módulos</figcaption></figure>
-      <figure><img loading="lazy" src="img/registock/produtos.webp" alt="Lista de produtos" data-leg="Lista de produtos com filtros de estoque, busca, importação e exportação."><figcaption>Produtos e estoque</figcaption></figure>
-      <figure><img loading="lazy" src="img/registock/pdv.webp" alt="Frente de caixa" data-leg="Frente de caixa (PDV) para vendas rápidas no balcão."><figcaption>Frente de caixa (PDV)</figcaption></figure>
-      <figure><img loading="lazy" src="img/registock/contas.webp" alt="Financeiro" data-leg="Financeiro: faturamento, taxas do canal, lucro, saldo e vencimentos."><figcaption>Financeiro</figcaption></figure>
-    </div>
   </section>
 
   <!-- ===================== CONTATO ===================== -->
